@@ -8,3 +8,4 @@ import PedidosView from "./Views/PedidosView.vue";
     <PedidosView />
 </template>
 
+
