@@ -9,7 +9,7 @@ function ObtenerPedidos() {
     return consulta.all();
 }
 
-function ObtenerPedidoPorCodigo(codigo) {
+function ObtenerPedido(codigo) {
     const consulta = db.prepare(`
         SELECT * FROM PEDIDOS
         WHERE codigo = ?
@@ -47,7 +47,7 @@ function CrearPedido(pedido) {
 
 module.exports = {
     ObtenerPedidos,
-    ObtenerPedidoPorCodigo,
+    ObtenerPedido,
     CrearPedido
 };
 
